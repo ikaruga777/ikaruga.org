@@ -20,6 +20,7 @@ tags: 近況
 - ブリしゃぶ美味しかった
 
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">富山行けないんだけど勝手にブリカイギってやつをやっています <a href="https://t.co/zluWu3kMbv">pic.twitter.com/zluWu3kMbv</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2009586261041070549?ref_src=twsrc%5Etfw">2026年1月9日</a></blockquote>
+
 ### 2月
 
 - RubyKaigi 業本気出しはじめる
@@ -29,6 +30,7 @@ tags: 近況
 - 東京Ruby会議13の告知をしたのがこの辺
 
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">超かぐや姫！みます <a href="https://t.co/kY8QgX9UBj">pic.twitter.com/kY8QgX9UBj</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2025401845376843792?ref_src=twsrc%5Etfw">2026年2月22日</a></blockquote>
+
 ### 3月
 
 - 初星音楽祭行った
@@ -36,12 +38,14 @@ tags: 近況
 - 宣伝兼ねて三浦半島.rb、Asakusa.rb、CRE Campと色々参加してた
 
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">これは完全に私用の五島軒アルストコラボのヌンティ。全段美味しいしポテチも美味しいし函館夜景紅茶も美味しい。 <a href="https://t.co/Z9KbEXkd7N">pic.twitter.com/Z9KbEXkd7N</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2031534201925939642?ref_src=twsrc%5Etfw">2026年3月11日</a></blockquote>
+
 ### 4月
 
 - [RubyKaigi 2026](https://uvb-76.hatenablog.com/entry/2026/06/15/130259)
 - モネ展を見に東京散歩
 
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">やんちゃハウスがやんちゃさんの実家に泊まる企画だと思われてるのかなり面白い</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2047321947357487611?ref_src=twsrc%5Etfw">2026年4月23日</a></blockquote>
+
 ### 5月
 
 - 超かぐや姫!.rb(Rubyistが立川に集まって超かぐや姫!を見る会合)
@@ -53,6 +57,7 @@ tags: 近況
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">沼津に来て寄り道しまくってる。川沿いに蒸留所あるの良すぎるな… <a href="https://t.co/aeVH2z2tSw">pic.twitter.com/aeVH2z2tSw</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2055513602350883265?ref_src=twsrc%5Etfw">2026年5月16日</a></blockquote>
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">やさしい日本語 <a href="https://x.com/hashtag/sekigahara01?src=hash&amp;ref_src=twsrc%5Etfw">#sekigahara01</a> <a href="https://t.co/byCJCo2imD">pic.twitter.com/byCJCo2imD</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2060550297416769972?ref_src=twsrc%5Etfw">2026年5月30日</a></blockquote>
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">よかったね… <a href="https://t.co/LuZ2MJZlGJ">pic.twitter.com/LuZ2MJZlGJ</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2058066987188981832?ref_src=twsrc%5Etfw">2026年5月23日</a></blockquote>
+
 ### 6月
 
 - 東京Ruby会議13を企んだ
@@ -70,6 +75,7 @@ tags: 近況
 - PHPカンファレンス2026と大吉祥寺.pmに2週連続で参加してた
 
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">普通に見るとこ多くておもろかった <a href="https://t.co/eW4iscDLz6">pic.twitter.com/eW4iscDLz6</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2073301354622394848?ref_src=twsrc%5Etfw">2026年7月4日</a></blockquote>
+
 ### 8月
 
 - 会社の開発合宿
@@ -126,6 +132,7 @@ tags: 近況
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">Liponesco良すぎるかも <a href="https://t.co/ZS27q982bs">pic.twitter.com/ZS27q982bs</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2099039664237838585?ref_src=twsrc%5Etfw">2026年9月13日</a></blockquote>
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">BAR QUITARにきた。無限にジンあって最高なんだけど、まさかの猫廼舎ポップアップのほぼ隣だった。 <a href="https://t.co/pZEgvPCapl">pic.twitter.com/pZEgvPCapl</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2053075738774085725?ref_src=twsrc%5Etfw">2026年5月9日</a></blockquote>
 <blockquote class="twitter-tweet" data-lang="ja" data-dnt="true"><p lang="ja" dir="ltr">関ケ原に行った時に買った辰巳のジンと一緒に買ったアブサンを我慢出来ずに飲んだけどなかなか強烈。北千住でアブサンはドクペ割りと学んだので、家にあったガラナで割ったら大分飲みやすくなった。 <a href="https://t.co/WsorLHcCY5">pic.twitter.com/WsorLHcCY5</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://x.com/UVB_76/status/2086423921310810480?ref_src=twsrc%5Etfw">2026年8月9日</a></blockquote>
+
 ## 買ってよかったかもしれないもの
 
 今年はあんまり散財していないかも。金がないとも言える。
