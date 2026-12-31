@@ -19,8 +19,7 @@ tags: 近況
 - 土日ひたすら寝ていた
 - ブリしゃぶ美味しかった
 
-https://x.com/UVB_76/status/2009586261041070549
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">富山行けないんだけど勝手にブリカイギってやつをやっています</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2009586261041070549?ref_src=twsrc%5Etfw">January 9, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 2月
 
 - RubyKaigi 業本気出しはじめる
@@ -29,23 +28,20 @@ https://x.com/UVB_76/status/2009586261041070549
 - 恒例、野毛で8時間のむかい
 - 東京Ruby会議13の告知をしたのがこの辺
 
-https://x.com/UVB_76/status/2025401845376843792
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">超かぐや姫！みます</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2025401845376843792?ref_src=twsrc%5Etfw">February 22, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 3月
 
 - 初星音楽祭行った
 - 五島軒のアルストロメリアコラボのヌンティ美味しかった
 - 宣伝兼ねて三浦半島.rb、Asakusa.rb、CRE Campと色々参加してた
 
-https://x.com/UVB_76/status/2031534201925939642
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これは完全に私用の五島軒アルストコラボのヌンティ。全段美味しいしポテチも美味しいし函館夜景紅茶も美味しい。</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2031534201925939642?ref_src=twsrc%5Etfw">March 11, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 4月
 
 - [RubyKaigi 2026](https://uvb-76.hatenablog.com/entry/2026/06/15/130259)
 - モネ展を見に東京散歩
 
-https://x.com/UVB_76/status/2047321947357487611
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">やんちゃハウスがやんちゃさんの実家に泊まる企画だと思われてるのかなり面白い</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2047321947357487611?ref_src=twsrc%5Etfw">April 23, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 5月
 
 - 超かぐや姫!.rb(Rubyistが立川に集まって超かぐや姫!を見る会合)
@@ -54,13 +50,9 @@ https://x.com/UVB_76/status/2047321947357487611
 - 関ケ原Ruby会議01に行った
 - レヴュースタァライト 9th 
 
-https://x.com/UVB_76/status/2055513602350883265
-
-https://x.com/UVB_76/status/2060550297416769972
-
-https://x.com/UVB_76/status/2058066987188981832
-
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">沼津に来て寄り道しまくってる。川沿いに蒸留所あるの良すぎるな…</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2055513602350883265?ref_src=twsrc%5Etfw">May 16, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">やさしい日本語 <a href="https://twitter.com/hashtag/sekigahara01?src=hash&amp;ref_src=twsrc%5Etfw">#sekigahara01</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2060550297416769972?ref_src=twsrc%5Etfw">May 30, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">よかったね…</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2058066987188981832?ref_src=twsrc%5Etfw">May 23, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 6月
 
 - 東京Ruby会議13を企んだ
@@ -77,8 +69,7 @@ https://x.com/UVB_76/status/2058066987188981832
 - KaigiEffect Kaigiで司会やった
 - PHPカンファレンス2026と大吉祥寺.pmに2週連続で参加してた
 
-https://x.com/UVB_76/status/2073301354622394848
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">普通に見るとこ多くておもろかった</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2073301354622394848?ref_src=twsrc%5Etfw">July 4, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ### 8月
 
 - 会社の開発合宿
@@ -130,12 +121,11 @@ https://x.com/UVB_76/status/2073301354622394848
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">10th Anniversary Grape Sour やばいサワーかもしれん</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2022601815582519705?ref_src=twsrc%5Etfw">February 14, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-https://x.com/UVB_76/status/2020434171416719463
-https://x.com/UVB_76/status/2093961746306535517
-https://x.com/UVB_76/status/2099039664237838585
-https://x.com/UVB_76/status/2053075738774085725
-https://x.com/UVB_76/status/2086423921310810480
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">🐎になってる</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2020434171416719463?ref_src=twsrc%5Etfw">February 8, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">こんにちは</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2093961746306535517?ref_src=twsrc%5Etfw">August 30, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Liponesco良すぎるかも</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2099039664237838585?ref_src=twsrc%5Etfw">September 13, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">BAR QUITARにきた。無限にジンあって最高なんだけど、まさかの猫廼舎ポップアップのほぼ隣だった。</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2053075738774085725?ref_src=twsrc%5Etfw">May 9, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">関ケ原に行った時に買った辰巳のジンと一緒に買ったアブサンを我慢出来ずに飲んだけどなかなか強烈。北千住でアブサンはドクペ割りと学んだので、家にあったガラナで割ったら大分飲みやすくなった。</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2086423921310810480?ref_src=twsrc%5Etfw">August 9, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ## 買ってよかったかもしれないもの
 
 今年はあんまり散財していないかも。金がないとも言える。
@@ -179,16 +169,14 @@ RubyKaigiに合わせて1泊分の荷物をつめこめて、日常でも使え�
 - アークナイツエンドフィールド
 
 学マスはHIFをゆるっとやっていた。VEIL美鈴が2凸できたので最強になりました。
-https://x.com/UVB_76/status/2062601975871787111
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ウォー突然美鈴S4+出た</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2062601975871787111?ref_src=twsrc%5Etfw">June 5, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 エンドフィールドは12月に突然初めて無事睡眠を破壊されている。やることが多すぎて本当にやばい。もうちょっと続けると思います。
 
 ## 二寺
 
 まだやってる。両皆伝維持ができたので嬉しい。単曲リザルトだと大犬鳥が一番デカかったかもなあ。
 
-https://x.com/UVB_76/status/2083911889248190886
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ベラべカラベラ繋いだりお米鳥-4で天を仰ぐなど</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2083911889248190886?ref_src=twsrc%5Etfw">August 2, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">8分軸叩いてる時が1番生を実感できる。chaos eater DPAのことを言っています。</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2127087210956791814?ref_src=twsrc%5Etfw">November 29, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 全然関係ないけど好きな曲にちなんだゲームを作らせていた。きがむいたら遊んであげてください。
@@ -239,8 +227,7 @@ https://m1dy-de.luxe/
 
 参加側で言うとやっぱり関ケ原のインパクトはでかかったなあ。酒含めて関ケ原まで足運んで良かったと思っている。
 
-https://x.com/UVB_76/status/2060628682180628549
-
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ほんとになに？ww <a href="https://twitter.com/hashtag/sekigahara01?src=hash&amp;ref_src=twsrc%5Etfw">#sekigahara01</a></p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2060628682180628549?ref_src=twsrc%5Etfw">May 30, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 来年もRubyKaigi 2027をよろしくお願いします。宮崎です。
 
 ## 仕事の話
