@@ -1,6 +1,6 @@
 ---
 title: 2026まとめ
-date: 2026-12-31T10:30:00+09:00
+date: 2026-12-31T23:40:00+09:00
 feed:
   enable: true
 layout: post
@@ -9,204 +9,250 @@ tags: 近況
 
 # 2026まとめ
 
-はい今年もやっていきましょう。
+今年もやっていきましょう。
 
 ## 月別
 
 ### 1月
 
-- 元旦午前4時の川崎大師で初詣
-- 省エネ。ひたすら寝ていた。
-- プロメアを観て2026が始まった
+- プロメアを観た
+- 土日ひたすら寝ていた
+- ブリしゃぶ美味しかった
+
+https://x.com/UVB_76/status/2009586261041070549
 
 ### 2月
 
-- プリティーシリーズ15th Art展にふらっと行ってokamaさんの原画にやられた
-- 超かぐや姫!を観た。油断してたら泣いた。2回見た
-- 野毛で8時間飲み散らかしてしまった
+- RubyKaigi 業本気出しはじめる
 - 函館に下見に行っていた
+- 超かぐや姫!を観た
+- 恒例、野毛で8時間のむかい
+- 東京Ruby会議13の告知をしたのがこの辺
+
+https://x.com/UVB_76/status/2025401845376843792
 
 ### 3月
 
-- 初星音楽祭行った。生バンド良すぎた
-- 五島軒のアルストロメリアコラボのヌンティ
-- 三浦半島.rb、Asakusa.rb、CRE Campと週末ごとにどこか行っていた
+- 初星音楽祭行った
+- 五島軒のアルストロメリアコラボのヌンティ美味しかった
+- 宣伝兼ねて三浦半島.rb、Asakusa.rb、CRE Campと色々参加してた
+
+https://x.com/UVB_76/status/2031534201925939642
 
 ### 4月
 
+- [RubyKaigi 2026](https://uvb-76.hatenablog.com/entry/2026/06/15/130259)
 - モネ展を見に東京散歩
-- [RubyKaigi 2026](https://uvb-76.hatenablog.com/entry/2026/06/15/130259)。ローカルオーガナイザーとして遊軍で玉拾いしていた。五稜郭タワーが特別ライトアップされて、街のスピーカーからMatzの声が流れる函館になっていた
+
+https://x.com/UVB_76/status/2047321947357487611
 
 ### 5月
 
-- 超かぐや姫!.rb。立川で3回目、映画館出た後に3秒くらいで聖地巡礼始まっていた
-- 横浜マリンタワーを階段で登って疲労困憊
+- 超かぐや姫!.rb(Rubyistが立川に集まって超かぐや姫!を見る会合)
+- SHHisコラボの横浜マリンタワーを階段で登って疲労困憊
 - 沼津の同僚に会いに行った
-- レヴュースタァライト9thの展示を見た
-- 関ケ原Ruby会議01。蓋を開けてみたら遠足だった
+- 関ケ原Ruby会議01に行った
+- レヴュースタァライト 9th 
+
+https://x.com/UVB_76/status/2055513602350883265
+
+https://x.com/UVB_76/status/2060550297416769972
+
+https://x.com/UVB_76/status/2058066987188981832
+
 
 ### 6月
 
+- 東京Ruby会議13を企んだ
+  - https://uvb-76.hatenablog.com/entry/2026/07/03/195829 では一切企み側の感想を述べていないのである
 - 高専DJ部で12年越しの演者側
-- 企画運営をやっていた[東京Ruby会議13](https://uvb-76.hatenablog.com/entry/2026/07/03/195829)が開催された
-- 上伊那ぼたん、この女わるいですよ
+- "Ruby on Rails" が登場するコンテンツこと上伊那ぼたんみてた
+- 同僚と野毛で飲む会2
+
+[![Untitled](https://live.staticflickr.com/65535/55736950855_ee95369ebb.jpg)](https://flic.kr/p/2sVhrDi "Untitled")[Untitled](https://flic.kr/p/2sVhrDi) by [ikaruga iura](https://www.flickr.com/photos/uvb_76/), on Flickr
 
 ### 7月
 
-- はじめての日光東照宮。帰りの焼肉あおぞらがやばい店だった
-- KaigiEffect Kaigiで司会進行
-- PHPカンファレンス2026と大吉祥寺.pmに2週連続で参加
+- はじめての日光東照宮で修学旅行生のコスプレした
+- KaigiEffect Kaigiで司会やった
+- PHPカンファレンス2026と大吉祥寺.pmに2週連続で参加してた
+
+https://x.com/UVB_76/status/2073301354622394848
 
 ### 8月
 
-- 会社の開発合宿に乗っかった
-- [魂のBPMを刻むゲーム](https://m1dy-de.luxe/)を作らせた
-- 宮崎行脚。ついでに大犬SPA鳥出した
-- そうめんを茹でて食べた
+- 会社の開発合宿
+- 高専関係者がエンカウントする謎会合
+- 同僚とそうめんを茹でて食べる会
 
 ### 9月
 
-- 10連休を作った。金はない
-- 暴力的にカワイイ初の2Daysに両日参加
-- 東京Ruby会議13の打ち上げ
-- 超かぐや姫!円盤が届いたので会社の会議室で鑑賞会を実施した
-- 弐寺33終わり
+- 10連休だったらしい
+- 超かぐや姫!円盤が届いたので会社の会議室で鑑賞会
+- サンエックスのポップアップストアが渋谷で発生していたのでぶた回収
+- 暴力的にカワイイ
+- pop'n music exhibition
 
 ### 10月
 
+- ここら辺から記憶が薄れている
 - 半年放置していたデスクトップPCを復活させた
-- 初めての人間ドック。採血で気を失う実績解除。健康になりたい
-- Kaigi on Rails。DHHからサインもらって、たのしい開発 スタートアップRubyの著者サインを13年かけてコンプリートした
-- Ave Mujica 7th LIVE「Virtus」に行った
-- 加齢した。レイヴンのおっさんとタメになった
+- 健康診断の採血で気を失う
+- Kaigi on Railsに参加した
+- Ave Mujica 7th LIVE「Virtus」に参加
+- 加齢してレイヴンのおっさんとタメに
 
 ### 11月
 
-- 学園アイドルマスター LIVE TOUR -標- ファイナル公演1日目。初めてのKアリで、空と約束が投下されて普通に泣いた
-- WhiteSeedの店長のバースデーイベントに凸って、Ruby on Aleをまた飲めた
+- 学園アイドルマスター LIVE TOUR -標- ファイナルに参加
 - 楽園追放の新作をみた。前作と比べるとだいぶ咀嚼が必要
-- 川崎解放区。今年も良すぎた。毎月やらん？
-- YAPC::Tokyo 2026に2日とも行った。締めは你好
-- Museを相棒として使い始めた
+- 川崎解放区
+- YAPC::Tokyo 2026に参加した
 
 ### 12月
 
-- 息も絶え絶え両皆伝維持に成功
-- ピクシブ技術祭に行った
-- RubyKaigi 2026の参加日記をやっと書いた
-- Tumblrアーカイブの傾向からUnaが生まれた
+- 両皆伝維持に成功
+- ピクシブ技術祭に参加した
 
 ## 酒と飯
 
-今年のMVPはVERTERE。10thのサワーも美味しかったし、Liponescoも最高。サワーセゾン最高かもしれない。
+今年もたくさん飲み食いした。
+
+思い出せるのだと以下。
+
+- [渋谷 旬彩料理　てん](https://tabelog.com/tokyo/A1303/A130301/13049843/)のぶりしゃぶ
+- 五島軒のアルストロメリアコラボのアフタヌーンティ
+- 群馬最高の焼肉あおぞら
+- 関ケ原で飲んだ辰巳のジン
+- 清澄白河の深川蒸留所の杏仁のカクテル
+- CATARATASのボトルショップ
+  -　昼のサンドイッチも良かったしKoRのアフターで押しかけて無限始めても受け入れてくれたの有り難すぎた
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">10th Anniversary Grape Sour やばいサワーかもしれん</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2022601815582519705?ref_src=twsrc%5Etfw">February 14, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-- 函館の「赤い風車」。30時までやっている定食屋が函館にあるなんて
-- 五島軒のヌンティ。全段美味しいしポテチも美味しいし函館夜景紅茶も美味しい
-- 宇都宮から足を伸ばした先の焼肉あおぞら
-- 清澄白河の深川蒸留所の杏仁のカクテル
-- CATARATASのボトルショップ。道玄坂方面の人々に知られたくない
-- 野毛。8時間飲み散らかしたり、半年に1回の会が恒例になったり
+https://x.com/UVB_76/status/2020434171416719463
+https://x.com/UVB_76/status/2093961746306535517
+https://x.com/UVB_76/status/2099039664237838585
+https://x.com/UVB_76/status/2053075738774085725
+https://x.com/UVB_76/status/2086423921310810480
 
-## 買ってよかったもの
+## 買ってよかったかもしれないもの
+
+今年はあんまり散財していないかも。金がないとも言える。
+
+### 不二貿易 コレクションケース
+
+いいフィギュアを飾りたくなったので買って居間に置いた。らあっというまにぬいに占拠された。テレビ台の棚とほとんど同じサイズなので隣においても違和感なくてよさみ。
+
+### Polaroid Go
+
+[Polaroid Go Generation 3 Black | ポラロイドカメラ – Polaroid 公式ショップ / VISTAL VISION](https://vistalvision.jp/products/polaroid-go_generation3_black_9192)
+
+小さいポラロイド。シュッと撮って渡せたら面白いかなって思って。写真のサイズがスマホに挟まるサイズなのがかなりいいと思う。ただし、ポラロイドのフィルムがはちゃめちゃに高いのが辛い。
+
+### MAMMUT Alto 28
+
+[アルト 28（Alto 28）（2570-00290）|URBANEERING（アーバニアリング）|men（メンズ）|MAMMUT - マムート - 公式オンラインストア](https://www.mammut.jp/items/2570-00290?srsltid=AY6E960yiFp-7sYwQ-NsJ4kiwUH5vXXiDVPI2UfFMarfLXhocfWN-sQd)
+
+RubyKaigiに合わせて1泊分の荷物をつめこめて、日常でも使えそうな鞄を求めて行き着いたのがこれ。WEXLEYはみんな使ってるし、Able Carryもしっくりこなくて流れ着いた先がまさかのMAMMUT。ここんところの通勤用としても使っているけどポケット多くて便利。荷物が底にたまって取り出しにくいのはバックパック共通の難点だと思ってるんだけどみんなどうしてるんだろう。これ解決しないかぎりアンチバックパックは継続... TYE DAY PACKとかの方がいいのかねえ。
+
+[THE DAY PACK｜かばん｜中川政七商店 公式サイト](https://www.nakagawa-masashichi.jp/shop/g/g4547639759610/?gad_source=1&gad_campaignid=21233405233&gbraid=0AAAAADv3qAJevf36bW_39KCNtdD413Zg0&gclid=CjwKCAiAl9jZBhBkEiwAyPbaHcZGZr_cFU40V_UYcVegnQI08E3I5EcMbIaElARhig5eaw_klTrKxBoCd2IQAvD_BwE)
 
 ### 山藤の財布
 
-6月に前の財布のボタンが破滅して、8月に人形町で買った。小さい財布がいいなーって思って選んだ結果ちょっと大きめになった。革の厚さや重なり具合って大きさに直結するなーという気持ちに。毎日手に取るものなので今年のベストバイ。
+[三つ折り財布 SPORT（スポルト）｜革財布の山藤オンラインショップ](https://shop-yamatou.com/?pid=143932767)
+
+6月にハンドメイドマーケットで買った財布のボタンが破滅したので8月に人形町で買った。カラーミーショップをご利用いただきありがとうございます。小さい財布がいいなーって思って選んだんだけど、結果ちょっと大きめになった。代わりに札やカード周りでちょっと余裕ができたのでヨシ。
 
 ### ミニアンプ
 
 ベース活動用にやっと買った。練習しましょう。
 
-### 超かぐや姫!の円盤
-
-届いた。会社の会議室で鑑賞会を実施した。私物のiLoud持ち込んだけど正解だったと思う。
-
-### PCケースとCPUクーラー
-
-水冷クーラーが死んで半年放置していたデスクトップを、AQUA UNOとDEEP COOL AK700 DIGITAL WHで復活させた。rekordboxとかiTunesとかのライブラリ引越しのこと考えなくて済んだので安泰。
-
 ## ゲーム
 
-8月はそこそこゲームしてた。スーパーメトロイドで古典を学び、そのままドレッドを2周。リズム天国では自分がいかに目で音ゲーをやっているかを思い知らされた。
+たいしたやってない。気がする。
 
-学マスは相変わらずゆるゆるとやっている。2周年おめでとう。初星音楽祭の生バンドが良すぎたので、サンフェーデッドを生ライブで聴けるまでは死ねない。
+- スーパーメトロイド
+- メトロイドドレッド
+- リズム天国
+- 時オカリメイク
+- アークナイツエンドフィールド
 
-スト6はリハビリしてみたけど自分でやると微塵も面白くなかった。
+学マスはHIFをゆるっとやっていた。VEIL美鈴が2凸できたので最強になりました。
+https://x.com/UVB_76/status/2062601975871787111
+
+エンドフィールドは12月に突然初めて無事睡眠を破壊されている。やることが多すぎて本当にやばい。もうちょっと続けると思います。
 
 ## 二寺
 
-去年の目標は「DPの下振れを減らして安定させる」だった。結果は12月に息も絶え絶え両皆伝維持に成功。エメラルダスと天空はめちゃくちゃ必死ですよう。安定したとは言い難いけど、維持は維持。
+まだやってる。両皆伝維持ができたので嬉しい。単曲リザルトだと大犬鳥が一番デカかったかもなあ。
 
-宮崎行脚のついでに大犬SPA鳥を出したり、レゾン墓で同時押し皿にボコボコにされたりしていた。
-
-33が終わって34よろしく。新曲ライバルにボコされているので頑張ります。9-1みんな高すぎねえか...
+https://x.com/UVB_76/status/2083911889248190886
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">8分軸叩いてる時が1番生を実感できる。chaos eater DPAのことを言っています。</p>&mdash; Ɩ ıかʓが (@UVB_76) <a href="https://twitter.com/UVB_76/status/2127087210956791814?ref_src=twsrc%5Etfw">November 29, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
+全然関係ないけど好きな曲にちなんだゲームを作らせていた。きがむいたら遊んであげてください。
+https://m1dy-de.luxe/
+
 ## 音楽(活動)
 
-RubyIlluminationsで今年もs01さんとB2B。6月の高専DJ部もB2Bで、RubyIlluminationsでかけられなかった手癖を色々流した。参加側としてはかなり初期からいたので、12年越しに演者側なのは感慨深い。
+変わらずDJやったりベース弾いたり。今年はRubyKaigi以外にも高専DJ部で音楽をかける係としてわちゃわちゃしてた。
 
-ベースも続いている。Rayを練習したり、たからもの、ピースサイン、女王騎士を弾いたり。ミュートが下手くそなのと、速いリズムで弾き負けている。
+最近は管楽器の勧誘が来ていて怖い。アルサクかベークラはあったら面白いかもしれないので安かったら要検討...か?
 
 ## 音楽(いい曲)
 
-今年もSpotifyでは初星学園の曲をたくさん聴きました。Feel Jewel Dream (James Landino Remix)は良すぎてRubyIlluminationsの音出しでしれっとかけてた。Luna say maybe (gaburyu Remix)は天才。
+買っていない曲のトップはこれら。 学マスと明透とSHHisで埋まってますね。
 
-超かぐや姫!のRayは今年の曲。ベースでも練習しているし、円盤鑑賞会でも聴いた。
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4UYtGXher48obM8tFXNO8m?utm_source=generator&si=f0a0ae02500447dd" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
-暴力的にカワイイではSnail's HouseのMemory of Beachとkamome sanoのFLOWERで世代を感じていた。VEILは暴力的にカワイイを体現している最高の曲だとは思う。
+最近だとメドレーの観察が熱い。
 
-Ave Mujicaはついにライブに行った。八芒星ダンス、顔、BADDY BADDYがよかった。8thがKアリらしいので結構興味アリ。
+<iframe width="560" height="315" src="https://www.youtube.com/embed/J63aZNuoRek?si=m7a8G8ptIYYlbG2s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+メタモルフォーゼは曲もいいんだけど、MVが最高すぎるのよね。
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Y_I_NOHVwzI?si=0dh7oSsJMAi5fKRW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+新しいなにか、ってのを今年は見つけられていない気がするので来年はなんか新しいところ掘りにいきたいね
 
 ## 写真
 
-フィルムは現像成功してるの3枚しかなくて困った。シャッター開かずにフィルム巻き上げされてる、これはカメラがダメってやつ。4月にはまた変なカメラ買ってしまった。
-
-函館の下見写真はFlickrにアルバム作ったのでそのうち増えたり増えなかったりします。
-
-<!-- TODO: FlickrかInstagramから3枚くらい -->
+たいした撮っていない!! α7IIのバッテリーは買い直したので持ち出したい気持ちはある気持ちは。
 
 ## 技術コミュニティ
 
-- RubyKaigi 2026(ローカルオーガナイザー)
-- 東京Ruby会議13(企画運営)
-- KaigiEffect Kaigi(司会進行)
-- 関ケ原Ruby会議01(参加)
-- YAPC::Tokyo 2026(参加)
-- PHPカンファレンス2026(参加)
-- 大吉祥寺.pm(参加)
-- Kaigi on Rails 2026(参加)
-- ピクシブ技術祭(参加)
-- CRE Camp(参加)
-- 三浦半島.rb、Asakusa.rb
+主にRuby周りのところにいた、はず。
 
-今年は色々な帽子を被った1年だった。ローカルオーガナイザー、企画運営、司会進行、そして隣町のカンファレンスを覗く人。運営に入ると知らない世界が見えるし、参加する側に戻ると運営の大変さがわかるようになっていた。
+- 企み
+  - RubyKaigi 2026(ローカルオーガナイザー)
+  - 東京Ruby会議13(企らみ)
+  - KaigiEffect Kaigi(企画、進行)
+- 参加
+  - 関ケ原Ruby会議01(参加)
+  - YAPC::Tokyo 2026(参加)
+  - PHPカンファレンス2026(参加)
+  - 大吉祥寺.pm(参加)
+  - Kaigi on Rails 2026(参加)
+  - CRE Camp(参加)
+  - 三浦半島.rb(参加)
 
-来年はRubyKaigi 2027宮崎。8月に宮崎行脚をしたので、来年4月の前後は忙しくなりそう。がんばろう〜。
+参加側で言うとやっぱり関ケ原のインパクトはでかかったなあ。酒含めて関ケ原まで足運んで良かったと思っている。
 
-## MuseとUna
+https://x.com/UVB_76/status/2060628682180628549
 
-11月頃からMuseを使い始めて、家計簿の仕分けやPrismトークンクイズみたいな小さな道具作りを任せるようになった。12月にはTumblrアーカイブの傾向からUnaが生まれた。詳しくはまた今度。
+来年もRubyKaigi 2027をよろしくお願いします。宮崎です。
 
 ## 仕事の話
 
-年始にプロジェクトが解体されて、Nuxtを触っていたところからまたRubyを見ています。
+年始にチームが解散されて、アプリケーション周りのさまざまをやるチーム(含みあり)に。Nuxtを触っていたところから離れて、RubyやRailsのアップデートしたり、CIの時間観測して早くしたり、物量あるものを倒したりupdate branchの怨嗟を止めるためにマージキューを入れたりしてたら10月あたりから記憶がない、という感じ。
 
-今年はAIエージェントと一緒に仕事するのが当たり前になった。障害の初動調査や初手の提案もAI君に頑張ってもらうし、Claude起動しているペインがブラウザのタブみたいに無限に増えてすぐ迷子になる。
+流石にAIエージェントくんにぶん投げないと話にならなくなってきたので、色々ぶん投げつつ物量に潰されないようにエージェントに面倒みてもらうような開発を個人ではしている。事情があり今はHerdr appとOrcaを併用している。 どっちもあまりできること変わらないので、ことが済んだらHerdr appに戻るかなあ。ここら辺は1月に定点観測してもいいかも。
 
-<!-- TODO: 去年の「今後数年どうするか」のその後 -->
+ちなみに、9月時点ではこんな感じです。
+https://do-gu.niwa.dev/@ikaruga777
 
-## 本
-
-- テクノロジーと世界経済史
-  - 大吉祥寺.pmで買った
-- たのしい開発 スタートアップRuby
-  - Kaigi on Railsで著者の皆様のサインを13年かけてコンプリートした
-- 上伊那ぼたん、酔へる姿は百合の花
-  - アニメ見て原作とりあえず買って読んでたけど、わるいですよこの女
+忘年会で「てめーはもっと金をもらえ(要約)」と同僚の皆様からありがたいフィードバックを受けたので、来年は少し頑張る感じで。
 
 ## 総じて
 
